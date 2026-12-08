@@ -1,0 +1,52 @@
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database and Patient Records
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Project Backups
+backups/
+
+# Generated Invoices and Exports
+exports/
+
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Testing Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Log Files
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
