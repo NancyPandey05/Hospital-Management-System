@@ -1,4 +1,6 @@
+import sys
 from pathlib import Path
+
 
 # ==========================================
 # APPLICATION INFORMATION
@@ -11,11 +13,21 @@ SUBJECT = "BBAT104 - Fundamentals of TQM"
 ACADEMIC_SESSION = "2026-27"
 QUALITY_GOAL = "Q03 - Improve Usability"
 
+
 # ==========================================
 # PROJECT PATHS
 # ==========================================
 
-BASE_DIR = Path(__file__).resolve().parent
+# Support both normal Python and Windows EXE
+if getattr(sys, "frozen", False):
+    BASE_DIR = Path(sys.executable).resolve().parent
+else:
+    BASE_DIR = Path(__file__).resolve().parent
+
+
+# ==========================================
+# DATA AND ASSETS DIRECTORIES
+# ==========================================
 
 DATA_DIR = BASE_DIR / "data"
 ASSETS_DIR = BASE_DIR / "assets"
@@ -23,6 +35,7 @@ ASSETS_DIR = BASE_DIR / "assets"
 DATABASE_PATH = DATA_DIR / "hospital.db"
 
 DATA_DIR.mkdir(parents=True, exist_ok=True)
+
 
 # ==========================================
 # WINDOW SETTINGS
@@ -34,12 +47,14 @@ WINDOW_HEIGHT = 850
 MIN_WINDOW_WIDTH = 1000
 MIN_WINDOW_HEIGHT = 650
 
+
 # ==========================================
 # DEFAULT APPEARANCE
 # ==========================================
 
 DEFAULT_APPEARANCE = "Light"
 DEFAULT_THEME = "blue"
+
 
 # ==========================================
 # APPLICATION COLORS
