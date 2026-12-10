@@ -1,0 +1,3 @@
+Defect_ID,Module,Category,Defect_Description,Severity,Possible_Root_Cause,Corrective_Action,Status,Verification_Status
+DEF001,Settings,Theme Configuration,Selected custom theme was not applied,Medium,Theme configuration handling,Updated theme configuration logic,Resolved,User Confirmed
+DEF002,Billing,Calculation,Payment and outstanding amount required automatic updating,High,Billing calculation and UI update logic,Improved automatic amount calculation,Resolved,User Confirmed
