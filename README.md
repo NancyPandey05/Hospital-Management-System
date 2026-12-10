@@ -147,3 +147,36 @@ control using the .gitignore file.
 This application was developed as an academic project
 for educational purposes. It is not intended for
 production-level clinical use.
+## TQM Documentation and Quality Analysis
+
+| Document | Link |
+|---|---|
+| SRS | [View](docs/SRS.md) |
+| System Architecture | [View](docs/System_Architecture.md) |
+| CTQ Parameters | [View](docs/CTQ_Parameters.md) |
+| CTQ Measurement | [View](docs/CTQ_Measurement_Report.md) |
+| SIPOC | [View](docs/SIPOC_Diagram.md) |
+| FMEA | [View](docs/FMEA_Matrix.md) |
+| FMEA Reassessment | [View](docs/FMEA_Reassessment.md) |
+| Checksheet | [View](docs/Checksheet.csv) |
+| Defect Log | [View](docs/Defect_Log.csv) |
+| PDCA | [View](docs/PDCA_Cycle.md) |
+| Poka-Yoke | [View](docs/Poka_Yoke.md) |
+| Kaizen | [View](docs/Kaizen.md) |
+| Test Summary | [View](docs/Test_Summary.md) |
+| Quality Audit | [View](docs/Quality_Audit_Report.md) |
+| Pareto Analysis | [View](docs/Pareto_Analysis_Report.md) |
+| User Manual | [View](docs/User_Manual.md) |
+| Installation Guide | [View](docs/Installation_Guide.md) |
+| Viva Guide | [View](docs/Viva_Guide.md) |
+
+## Statistical Quality Control Charts
+
+### Pareto Chart
+
+![Pareto Chart](docs/diagrams/Pareto_Chart.png)
+
+### Fishbone Diagram
+
+![Fishbone Diagram](docs/diagrams/Fishbone_Diagram.png)
+
