@@ -5,9 +5,9 @@
 "TC004","Custom Themes","Select Green theme","Green theme applied","Green theme applied successfully","PASS","","Manual testing - User confirmed"
 "TC005","Custom Themes","Select Purple theme","Purple theme applied","Purple theme applied successfully","PASS","","Manual testing - User confirmed"
 "TC006","Settings","Restart application after changing theme","Selected theme retained","Selected theme retained after restart","PASS","","Manual testing - User confirmed"
-"TC007","Dashboard","Verify patient count","Count matches database records","","Pending","",""
-"TC008","Dashboard","Verify doctor count","Count matches database records","","Pending","",""
-"TC009","Dashboard","Verify appointment count","Count matches applicable records","","Pending","",""
+"TC007","Dashboard","Verify patient count","Count matches database records","Patient count updated from 0 to 1","PASS","","Empty database and dynamic testing - User confirmed"
+"TC008","Dashboard","Verify doctor count","Count matches database records","Doctor count updated from 0 to 1","PASS","","Empty database and dynamic testing - User confirmed"
+"TC009","Dashboard","Verify appointment count","Count matches applicable records","Scheduled appointment count updated from 0 to 1","PASS","","Empty database and dynamic testing - User confirmed"
 "TC010","Search Filters","Search existing patient","Correct patient displayed","","Pending","",""
 "TC011","Search Filters","Search nonexistent patient","No matching record displayed","","Pending","",""
 "TC012","Search Filters","Clear search input","All applicable records displayed","","Pending","",""
@@ -38,4 +38,4 @@
 "TC037","Medical Records","Search patient medical history","Correct history displayed","","Pending","",""
 "TC038","Database","Restart application after saving record","Record remains available","","Pending","",""
 "TC039","Windows EXE","Launch using desktop shortcut","Application opens successfully","","Pending","",""
-"TC040","Navigation","Open all main application modules","All modules accessible","","Pending","",
+"TC040","Navigation","Open all main application modules","All modules accessible","","Pending","",""
